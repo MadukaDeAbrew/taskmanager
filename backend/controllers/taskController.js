@@ -54,3 +54,6 @@ res.status(500).json({ message: error.message });
 }
 };
 module.exports = { getTasks, addTask, updateTask, deleteTask };
+
+// Test line 1 for Git commit
+console.log("Testing Git commit functionality...");
